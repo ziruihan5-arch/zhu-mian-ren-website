@@ -1,0 +1,24 @@
+# 用 XcodeGen 生成 Xcode 工程：brew install xcodegen && xcodegen generate
+name: PhotoSorter
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PhotoSorter:
+    type: application
+    platform: iOS
+    sources:
+      - PhotoSorter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.photosorter
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 照片整理
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: 需要访问照片，以便按类型筛选、整理和删除照片。所有处理都在本机完成。
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
